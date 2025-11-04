@@ -1,5 +1,5 @@
 <?php
-require_once '../db.php';
+require_once 'db.php';
 
 function atualizarUsuario($id, $nome, $email) {
     global $conn;

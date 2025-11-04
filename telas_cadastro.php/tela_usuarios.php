@@ -1,5 +1,5 @@
 <?php
-require_once '../db.php';
+require_once '../crud/db.php';
 require_once '../crud/create.php';
 require_once '../crud/read.php';
 require_once '../crud/update.php';

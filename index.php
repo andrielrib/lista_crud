@@ -1,5 +1,5 @@
 <?php
-require_once 'db.php';
+require_once 'crud/db.php';
 require_once 'crud/read.php';
 require_once 'crud/update.php';
 require_once 'crud/delete.php';
@@ -34,8 +34,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <h1>Kanban - Gerenciamento de Tarefas</h1>
     
     <div class="nav">
-        <a href="telas_carregamento/tela_tarefas.php">Gerenciar Tarefas</a>
-        <a href="telas_carregamento/tela_usuarios.php">Gerenciar Usuários</a>
+        <a href="telas_cadastro.php/tela_tarefas.php">Gerenciar Tarefas</a>
+        <a href="telas_cadastro.php/tela_usuarios.php">Gerenciar Usuários</a>
     </div>
     
     <div class="filtros">
@@ -120,7 +120,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                         </select>
                         <button type="submit" name="update_status">Atualizar Status</button>
                     </form>
-                    <a href="telas_carregamento/tela_tarefas.php?edit=<?php echo $t['id']; ?>"><button name="editar">Editar</button></a>
+              
                     <form method="POST" style="display:inline;">
                         <input type="hidden" name="id" value="<?php echo $t['id']; ?>">
                         <button type="submit" name="delete" onclick="return confirm('Confirmar exclusão?')">Deletar</button>
